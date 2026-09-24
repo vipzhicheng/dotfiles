@@ -122,3 +122,6 @@ dot zsh.d/ai.zsh
 dot zsh.d/kaku.zsh
 dot zsh.d/custom.zsh
 dot zsh/.zshrc.local.zsh 2>/dev/null || true
+
+# Added by Comate (zulu-cli)
+export PATH="/Users/zhicheng/.comate/zulu-cli/bin:$PATH"
