@@ -1,0 +1,6 @@
+# Starship defaults to 500 ms, which is too short for Git status checks in
+# larger repositories or while filesystem activity is high.
+command_timeout = 2000
+
+[battery]
+disabled = true
