@@ -70,6 +70,10 @@ ZSH_THEME="robbyrussell"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
+
+# 历史补全提示样式：默认 fg=8 是亮黑，深色背景下几乎看不见，改用中灰 244
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=244'
+
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
 
 source $ZSH/oh-my-zsh.sh
