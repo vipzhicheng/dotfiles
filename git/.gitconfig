@@ -1,7 +1,7 @@
 [core]
 	excludesfile = ~/.gitignore_global
 	pager = delta
-	fsmonitor = true
+	fsmonitor = false
 
 [difftool "sourcetree"]
 	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
@@ -38,3 +38,12 @@
 
 [include]
 	path = ~/.gitconfig.local
+[user]
+	name = Richard Yu
+	email = vipzhicheng@gmail.com
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential

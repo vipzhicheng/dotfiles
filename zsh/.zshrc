@@ -125,3 +125,16 @@ dot zsh/.zshrc.local.zsh 2>/dev/null || true
 
 # Added by Comate (zulu-cli)
 export PATH="/Users/zhicheng/.comate/zulu-cli/bin:$PATH"
+
+# bun completions
+[ -s "/Users/zhicheng/.bun/_bun" ] && source "/Users/zhicheng/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+export PATH="$HOME/.local/bin:$PATH"
+
+# .NET SDK
+export DOTNET_ROOT="$HOME/.dotnet"
+export PATH="$HOME/.dotnet:$PATH"
