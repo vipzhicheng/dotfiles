@@ -70,6 +70,10 @@ ZSH_THEME="robbyrussell"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
+
+# 历史补全提示样式：默认 fg=8 是亮黑，深色背景下几乎看不见，改用中灰 244
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=244'
+
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
 
 source $ZSH/oh-my-zsh.sh
@@ -138,3 +142,7 @@ export PATH="$HOME/.local/bin:$PATH"
 # .NET SDK
 export DOTNET_ROOT="$HOME/.dotnet"
 export PATH="$HOME/.dotnet:$PATH"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/zhicheng/.lmstudio/bin"
+# End of LM Studio CLI section
